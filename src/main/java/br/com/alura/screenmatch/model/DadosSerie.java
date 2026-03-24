@@ -4,5 +4,9 @@ import com.fasterxml.jackson.annotation.JsonAlias;
 
 public record DadosSerie(@JsonAlias("Title") String titulo,
                          @JsonAlias("totalSeasons") Integer totalTemporadas,
-                         @JsonAlias("imdbRating") String avaliacaoIMDB) {
+                         @JsonAlias("imdbRating") String avaliacaoOMDB,
+                         @JsonAlias("Genre") String genero,
+                         @JsonAlias("Actors") String atores,
+                         @JsonAlias("Poster") String poster,
+                         @JsonAlias("Plot") String sinopse){
 }
